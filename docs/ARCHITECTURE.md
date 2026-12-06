@@ -49,7 +49,7 @@ The gateway exposes liveness/readiness and API documentation alongside public, c
 
 ### Discovery and retrieval
 
-Discovery produces candidate URLs and metadata. Retrieval is isolated behind a fetch pool, with a direct tier and browser-backed escalation path. This boundary lets candidate generation remain distinct from network retrieval and gives the system separate controls and telemetry for each stage.
+Discovery produces candidate URLs and metadata. Retrieval is isolated behind a fetch pool, with a direct tier and browser-backed escalation path. This boundary lets candidate generation remain distinct from network retrieval and gives the system separate controls and telemetry for each stage
 
 ### Extraction
 
